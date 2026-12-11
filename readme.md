@@ -24,7 +24,7 @@ This example contains source code for the most requested custom items you can us
 
 ## Country Sales Dashboard
 
-The dashboard displays product sales for the selected category. Use the _Country_ parameter to filter data by country. Select a category in the Polar Chart to display product sales for this category in the table.
+The dashboard displays product sales for the selected category. Use the _Country_ parameter to filter data by country. Select a category within the Polar Chart to display product sales for this category in the table.
 
 This dashboard contains the following custom items:
 
@@ -66,7 +66,7 @@ The **Polar Chart** custom item allows you to use the DevExtreme [dxPolarChart](
 
 **View Script**: [ParameterItem.js](CS/AspNetCoreCustomItem/wwwroot/js/ParameterItem.js)
 
-The **Parameter** custom item renders the [Dashboard Parameters dialog](https://docs.devexpress.com/Dashboard/117571) content inside the dashboard layout and allows you to edit and submit parameter values. The item supports the following settings that you can configure in the Web Dashboard UI:
+The **Parameter** custom item renders the [Dashboard Parameters](https://docs.devexpress.com/Dashboard/117571) dialog content within the dashboard layout and allows you to edit and submit parameter values. The item supports the following settings that you can configure in the Web Dashboard UI:
 
 ![Parameter custom item and its Show Headers, Show Parameter Name, and Automatic Updates options](images/parameter-item.png)
 
@@ -102,7 +102,7 @@ The **Web Page** custom item displays a single web page or a set of pages in an 
 
 ![Web Page custom item that displays a Wikipedia page and its URL option](images/web-page-item.png)
 
-- **URL** - Specifies a web page URL. You can set a single page or a set of pages (for example, `https://en.m.wikipedia.org/wiki/{0}`, the default value). If you add a dimension and specify the `{0}` placeholder, the item replaces the placeholder with the current dimension value and displays the page located at this address.
+- **URL** - Specifies a web page URL. You can set a single page or a set of pages (default). If you add a dimension and specify the `{0}` placeholder (for example, `https://en.m.wikipedia.org/wiki/{0}`), the item replaces the placeholder with the current dimension value and displays the page located at this address.
 
 ## Tasks Dashboard
 
